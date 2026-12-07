@@ -2,7 +2,7 @@
   "name": "flask_json",
   "package": "Flask-JSON",
   "version": "1.0.0",
-  "title": "مكتبة flask_json — مكتبة flask_json للغة APL للغة APL",
+  "title": "مكتبة flask_json للغة APL",
   "description": "مكتبة flask_json للغة APL. كلمات عربية للغة APL تلف حزمة flask_json.",
   "entry": "flask_json_funcs.py",
   "license": "PSF-2.0",
